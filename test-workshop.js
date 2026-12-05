@@ -1,0 +1,3 @@
+const assert=require('node:assert/strict'); const {euclid,distribution}=require('./workshop.js');
+assert.deepEqual(euclid(84,30),{gcd:6,rows:[[84,30,2,24],[30,24,1,6],[24,6,4,0]]});assert.equal(euclid(12,36).gcd,12);assert.equal(euclid(17,13).gcd,1);assert.throws(()=>euclid(0,2));
+assert.deepEqual(distribution(3),{counts:[1,3,3,1],total:8});for(let n=1;n<=12;n++){const d=distribution(n);assert.equal(d.counts.reduce((a,b)=>a+b,0),d.total);assert.deepEqual(d.counts,[...d.counts].reverse())}assert.throws(()=>distribution(13));console.log('Euclidean algorithm and exact coin distributions passed all checks.');
