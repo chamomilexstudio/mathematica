@@ -2,3 +2,5 @@
 /* Clearer notebook scale and touch targets; math unchanged. */
 header{align-items:center;gap:.4rem 1rem;padding-block:1.05rem}header nav{display:flex;flex-wrap:wrap;gap:0 .9rem}header nav a{display:inline-flex;align-items:center;min-height:44px;margin:0}
 h1{font-size:clamp(2rem,5vw,3.7rem);margin:.75rem 0}.intro{font-size:clamp(1.1rem,2vw,1.25rem);margin-bottom:.9rem}.index{gap:0 1.1rem;padding:.3rem 0}.index a{display:inline-flex;align-items:center;min-height:44px}section{padding:1.8rem 0}h3{font-size:clamp(1.45rem,3vw,1.85rem)}summary,button{min-height:44px}summary{padding-block:.6rem}details{padding:.3rem .85rem}input{min-height:44px}
+
+.concept-link{font:.8rem/1.5 monospace;color:#4e6154;margin:.2rem 0 .55rem}.concept-link a{display:inline-flex;align-items:center;min-height:44px}
