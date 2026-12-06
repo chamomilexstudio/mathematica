@@ -25,3 +25,7 @@ node test-workshop.js
 ## Next stages
 
 Expand the foundations with sets, algebra, geometry and functions through original problem families and visual arguments. Then add more rigorous source notes, historical context, and small learning-usability trials (with participant consent). Use solving, explanation and transfer—not time spent or checkmarks—to assess understanding. Avoid copying textbook material or implying a completed comprehensive curriculum.
+
+## Educational purpose
+
+Mathematica exists to cultivate curiosity, foundational aptitude and intellectual independence. A learner should understand why a result holds, explain it in their own words, test it against examples and apply it in unfamiliar situations. The atlas is a guide, not a ranking system or a substitute for careful instruction. Avoid fixed labels of ability, competitive pressure and misleading mastery claims. Keep the core learning experience accessible without accounts, tracking, AI or permanent network access. Use original problems, clear prerequisites, meaningful hints, worked explanations and multiple ways of representing ideas. Invite voluntary feedback and measure progress by understanding rather than engagement metrics. Preserve the independent educational identity of the project; any collaboration with Koliada is prospective.
