@@ -27,8 +27,8 @@ class Scanner(HTMLParser):
 class AtlasTests(unittest.TestCase):
     def test_graph_and_generation(self):
         self.assertEqual(atlas.validate(DATA), BY_ID)
-        self.assertEqual(len(BY_ID), 19)
-        self.assertEqual(sum(len(c['prerequisites']) for c in BY_ID.values()), 30)
+        self.assertEqual(len(BY_ID), 22)
+        self.assertEqual(sum(len(c['prerequisites']) for c in BY_ID.values()), 36)
         self.assertEqual(atlas.build(DATA), (ROOT/'atlas.html').read_text())
     def test_local_links_and_anchors(self):
         pages={}
@@ -54,6 +54,14 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(Fraction(sum(t.count('H')==1 for t in product('HT',repeat=2)),4),Fraction(1,2));self.assertIn('1/2',BY_ID['probability']['answer'])
         a,b={1,3,5},{3,4,5};self.assertEqual(a&b,{3,5});self.assertEqual(a|b,{1,3,4,5})
         for n in range(-10,11):self.assertEqual((n+n+1)%2,1)
+    def test_new_foundations(self):
+        self.assertEqual({'a','c'}-{'b','c'},{'a'})
+        self.assertEqual({'a','b','c','d'}-{'a','c'},{'b','d'})
+        for x in range(-5,6):
+            self.assertEqual(4*(x-3),4*x-12)
+            self.assertEqual(6*x+18,6*(x+3))
+        self.assertEqual(Fraction(9-5,3-1),2)
+        self.assertEqual(5-2*1,3)
     def test_invalid_prerequisite_rejected(self):
         invalid=json.loads(json.dumps(DATA));invalid['concepts'][0]['prerequisites']=['probability']
         with self.assertRaises(AssertionError):atlas.validate(invalid)
