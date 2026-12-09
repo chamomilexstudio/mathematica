@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Mathematica practice: fifteen foundation topics from whole numbers to linear equations, with unlimited generated problems, instant checking and step-by-step solutions.">
+<title>Mathematica — Practice</title>
+<link rel="stylesheet" href="workshop.css">
+<link rel="stylesheet" href="practice.css">
+<script src="practice.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to practice</a>
+<header><a href="index.html">Mathematica</a><nav aria-label="Main navigation"><a href="atlas.html">Atlas</a><a href="problems.html">Problems</a><a href="practice.html" aria-current="page">Practice</a><a href="index.html#library">Library</a></nav></header>
+<main id="main">
+  <h1>Practice</h1>
+  <p class="intro">A path through the foundations, from whole numbers to equations. Each topic begins with why it works, then gives as many problems as you want. Answers are checked exactly; fractions, decimals and mixed numbers are all accepted.</p>
+  <div class="practice">
+    <nav class="path" aria-label="Topics in order"><ol id="topic-list"></ol></nav>
+    <section id="panel" aria-labelledby="topic-title" hidden>
+      <p class="stage" id="topic-stage"></p>
+      <h2 class="topic" id="topic-title"></h2>
+      <p class="why" id="topic-why"></p>
+      <div class="problem">
+        <p class="prompt" id="prompt" aria-live="polite"></p>
+        <form id="form" autocomplete="off">
+          <label for="answer">Your answer</label>
+          <div class="answer-row"><input id="answer" inputmode="text" spellcheck="false"><span id="unit" class="unit"></span><button type="submit">Check</button></div>
+        </form>
+        <p id="feedback" role="status"></p>
+        <div class="actions"><button type="button" id="step" class="quiet">Show a step</button><button type="button" id="new" class="quiet">New problem</button></div>
+        <ol id="steps" class="steps"></ol>
+      </div>
+      <p class="tally" id="tally"></p>
+      <p class="pager"><a id="prev" href="#"></a><a id="next" href="#"></a></p>
+    </section>
+    <noscript><p>The practice problems need JavaScript. The <a href="atlas.html">atlas</a> and <a href="problems.html">problems</a> work without it.</p></noscript>
+  </div>
+</main>
+<footer><a href="atlas.html">Concept atlas</a> · Original generated exercises · nothing is stored or sent</footer>
+</body>
+</html>

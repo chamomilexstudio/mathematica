@@ -1,0 +1,45 @@
+/* Practice page. Builds on workshop.css (same paper, ink and accent). */
+main { max-width: 1040px; }
+header nav a[aria-current="page"] { text-decoration-thickness: 2px; }
+.practice { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3rem); align-items: start; margin-top: 1.5rem; }
+.path { position: sticky; top: 1rem; border-top: 2px solid var(--ink); }
+.path ol { list-style: none; margin: 0; padding: 0; }
+.path li a { display: flex; align-items: center; min-height: 40px; padding: .2rem 0; border-bottom: 1px solid var(--line); text-decoration: none; font-size: .95rem; }
+.path li a:hover { text-decoration: underline; }
+.path li a[aria-current] { color: var(--accent); font-weight: 600; }
+.path li.stage { font: .72rem/1.5 monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); padding: 1rem 0 .3rem; }
+.path li.stage:first-child { padding-top: .6rem; }
+#panel { min-width: 0; }
+.stage { font: .8rem/1.5 monospace; letter-spacing: .06em; color: var(--accent); margin: 0; }
+.topic { font: 400 clamp(1.8rem, 4vw, 2.6rem)/1.1 Georgia, serif; letter-spacing: -.02em; color: var(--ink); margin: .3rem 0 .8rem; }
+.why { max-width: 60ch; margin: 0 0 1.5rem; }
+.problem { background: var(--light); padding: clamp(1rem, 3vw, 1.6rem); }
+.prompt { font-size: clamp(1.35rem, 3vw, 1.8rem); line-height: 1.35; margin: 0 0 1rem; font-variant-numeric: tabular-nums; }
+#form { display: block; }
+#form label { display: block; font: .85rem system-ui; }
+.answer-row { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-top: .3rem; }
+#answer { max-width: 12rem; min-height: 44px; font-size: 1.2rem; }
+.unit { font: .9rem system-ui; color: var(--accent); }
+.answer-row button, .actions button { min-height: 44px; }
+.actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .8rem; }
+button.quiet { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+button:disabled { opacity: .55; cursor: default; }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+#feedback { min-height: 1.6em; margin: .8rem 0 0; font: 1rem/1.5 system-ui; }
+#feedback.right { color: #2f6b3c; }
+#feedback.wrong { color: #8f3b2a; }
+#feedback.note { color: var(--ink); }
+.steps { margin: 1rem 0 0; padding-left: 1.4rem; }
+.steps li { margin: .35rem 0; }
+.tally { font: .85rem system-ui; color: #5b6359; margin-top: 1rem; min-height: 1.3em; }
+.pager { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+.pager a { display: inline-flex; align-items: center; min-height: 44px; }
+.pager a[hidden] { display: none; }
+@media (max-width: 760px) {
+  .practice { grid-template-columns: 1fr; }
+  .path { position: static; }
+  .path ol { display: flex; flex-wrap: wrap; gap: 0 1rem; }
+  .path li.stage { width: 100%; padding-bottom: 0; }
+  .path li a { border-bottom: 0; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }

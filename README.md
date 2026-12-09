@@ -14,12 +14,17 @@ Open `index.html` directly in a browser, or run `python3 -m http.server 8000` in
 
 The six original guided problems connect number, structure, space, change, uncertainty and reasoning. Each links back to a relevant concept. The original odd-number square diagram and exact Euclidean-algorithm / coin-outcome experiments remain in place.
 
+## Practice
+
+`practice.html` is a path through the foundations in fifteen topics: whole-number operations, order of operations, negative numbers, factors and multiples, fractions, decimals, percentages, ratio and proportion, rates, units and conversion, powers and scientific notation, expressions and linear equations. Each topic opens with a short explanation of why it works, then generates unlimited problems. Answers are checked exactly as fractions, so 0.5, 1/2 and 2/4 are all accepted (except where lowest terms are asked for); each problem can reveal its solution one step at a time. Nothing is stored or sent. Generators and the checker live in `practice.js`; `node test-practice.js` checks 400 problems per topic.
+
 ## Validate locally
 
 ```sh
 python3 tools/build_atlas.py --check
 python3 -m unittest discover -s tests -v
 node test-workshop.js
+node test-practice.js
 ```
 
 ## Next stages
