@@ -2,7 +2,7 @@
 
 An independent mathematical atlas and problem-solving notebook. Prototype **0.4** retains the two-path approach: explore disciplines from above, and build competence from below through concepts, explanations and problems.
 
-Open `index.html` directly in a browser, or run `python3 -m http.server 8000` in this directory. It is a plain static site with no dependencies, account, tracking or external model calls. No hosting deployment is configured.
+Open `index.html` directly in a browser, or run `python3 -m http.server 8000` in this directory. It is a plain static site with no dependencies, account, tracking or external model calls. Published at https://chamomile.studio/mathematica/ with `./deploy.sh` (commit and push first).
 
 ## Concept atlas
 
